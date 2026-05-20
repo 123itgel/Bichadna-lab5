@@ -1,0 +1,199 @@
+/* frontpic */
+.image1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  background: #dfe7f5;
+  gap: 40px;
+}
+
+.image1-left {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #111827;
+}
+
+.hero-title span {
+  color: #111827;
+}
+
+.hero-sub {
+  margin-top: 16px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.hero-btns .solid-btn {
+  padding: 10px 24px;
+  font-size: 15px;
+}
+
+.hero-btns .outline-btn {
+  padding: 10px 24px;
+  font-size: 15px;
+}
+
+.image1-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.image1-placeholder {
+  width: 100%;
+  max-width: 480px;
+  height: 320px;
+  background: #c8d9f0;
+  border-radius: 16px;
+}
+
+/* steps */
+.steps {
+  background: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.steps h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #111827;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.step-card h3 {
+  margin-top: 15px;
+  color: #111827;
+}
+
+.step-card p {
+  margin-top: 10px;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.step-number {
+  width: 45px;
+  height: 45px;
+  margin: auto;
+  border-radius: 50%;
+  background: #3b82f6;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* recent jobs */
+.recent {
+  background: #f5f5f7;
+  padding: 70px 80px;
+  text-align: center;
+}
+
+.recent-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.recent-sub {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 36px;
+}
+
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.recent-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.recent-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.recent-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3b82f6;
+}
+
+.recent-meta {
+  font-size: 13px;
+  color: #6b7280;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.recent-btn {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  color: #374151;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.recent-btn:hover {
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+.recent-more {
+  margin-top: 36px;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .image1 { flex-direction: column; padding: 40px 24px; }
+  .image1-right { display: none; }
+  .recent { padding: 40px 24px; }
+  .recent-grid { grid-template-columns: 1fr 1fr; }
+  .steps-grid { grid-template-columns: 1fr; }
+}
